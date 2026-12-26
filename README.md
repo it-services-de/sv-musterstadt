@@ -1,9 +1,9 @@
 # SV Musterstadt 1921
 
 Beispielwebsite eines fiktiven Fußballvereins. Sie ist eine Referenz für den Webdesign-Service von
-[Hannes Schaletzky](https://hschaletzky.com).
+[Hannes Schaletzky](https://it-wart.de) (IT-Wart).
 
-**Live:** https://sv-musterstadt.hschaletzky.com
+**Live:** https://sv-musterstadt.it-wart.de
 
 ## Stack
 
@@ -14,7 +14,7 @@ Beispielwebsite eines fiktiven Fußballvereins. Sie ist eine Referenz für den W
 - Bilder über `astro:assets` → AVIF/WebP in mehreren Größen, Schriften selbst gehostet (Fontsource)
 - Strikte Content Security Policy mit Hashes, kein Tracking, keine Cookies, keine Drittanbieter
 - Ausgeliefert von Caddy in einem schlanken Container, Deployment über das
-  [hschaletzky-infra](https://github.com/hannesschaletzky/hschaletzky-infra)-Repo
+  [it-wart-infra](https://github.com/it-wart/it-wart-infra)-Repo (privat; bis 26.12.2026 hschaletzky-infra)
 
 ## Drei Designs, ein Inhalt
 
@@ -60,11 +60,11 @@ Die Tabelle sortiert sich selbst.
 
 Jeder Push auf `main` löst `.github/workflows/deploy.yml` aus:
 
-1. `astro check` und Bau des Docker-Images (amd64), Push nach `ghcr.io/hannesschaletzky/sv-musterstadt`
+1. `astro check` und Bau des Docker-Images (amd64), Push nach `ghcr.io/it-wart/sv-musterstadt`
 2. `ssh deploy@<server> deploy sv-musterstadt` → Der Server zieht das neue Image und startet den Container neu
 
 Benötigte Secrets (im Environment `production`): `DEPLOY_SSH_KEY`, `DEPLOY_HOST`, `DEPLOY_KNOWN_HOSTS`.
-Details stehen im infra-Repo.
+Details stehen im it-wart-infra-Repo.
 
 ## Bildnachweise
 

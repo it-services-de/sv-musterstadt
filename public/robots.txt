@@ -1,4 +1,4 @@
 User-agent: *
 Allow: /
 
-Sitemap: https://sv-musterstadt.hschaletzky.com/sitemap-index.xml
+Sitemap: https://sv-musterstadt.it-wart.de/sitemap-index.xml

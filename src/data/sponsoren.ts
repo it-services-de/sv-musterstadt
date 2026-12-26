@@ -10,7 +10,7 @@ export interface Sponsor {
 export const hauptsponsor = {
   name: 'Tischlerei Mustermann',
   branche: 'Möbel und Innenausbau aus Musterstadt',
-  url: 'https://tischlerei-mustermann.hschaletzky.com/',
+  url: 'https://tischlerei-mustermann.it-wart.de/',
   text: 'Seit 2019 steht die Tischlerei Mustermann auf der Brust unserer Ersten. Max Mustermann hat selbst zwölf Jahre in der Abwehr des SV gespielt. Die Trainerbänke am Rasenplatz hat seine Werkstatt aus heimischer Eiche gebaut.',
 };
 
