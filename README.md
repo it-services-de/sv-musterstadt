@@ -14,7 +14,7 @@ Beispielwebsite eines fiktiven Fußballvereins. Sie ist eine Referenz für den W
 - Bilder über `astro:assets` → AVIF/WebP in mehreren Größen, Schriften selbst gehostet (Fontsource)
 - Strikte Content Security Policy mit Hashes, kein Tracking, keine Cookies, keine Drittanbieter
 - Ausgeliefert von Caddy in einem schlanken Container, Deployment über das
-  [it-services-infra](https://github.com/it-wart/it-services-infra)-Repo (privat; bis 26.12.2026 hschaletzky-infra)
+  [it-services-infra](https://github.com/it-services-de/it-services-infra)-Repo (privat; bis 26.12.2026 hschaletzky-infra)
 
 ## Drei Designs, ein Inhalt
 
@@ -60,7 +60,7 @@ Die Tabelle sortiert sich selbst.
 
 Jeder Push auf `main` löst `.github/workflows/deploy.yml` aus:
 
-1. `astro check` und Bau des Docker-Images (amd64), Push nach `ghcr.io/it-wart/sv-musterstadt`
+1. `astro check` und Bau des Docker-Images (amd64), Push nach `ghcr.io/it-services-de/sv-musterstadt`
 2. `ssh deploy@<server> deploy sv-musterstadt` → Der Server zieht das neue Image und startet den Container neu
 
 Benötigte Secrets (im Environment `production`): `DEPLOY_SSH_KEY`, `DEPLOY_HOST`, `DEPLOY_KNOWN_HOSTS`.
